@@ -1,22 +1,52 @@
 {
- "generatedAt": "2026-12-21T19:06:22.651Z",
+ "generatedAt": "2026-12-22T16:53:19.783Z",
  "source": "API pública do GitHub",
  "games": {
   "hospedeiro": {
    "repoUrl": "https://github.com/jaapa07/hosped",
-   "pushedAt": "2026-12-18",
+   "pushedAt": "2026-12-21",
    "firstCommit": "2026-12-17",
-   "commitCount": 31,
+   "commitCount": 37,
    "origins": [
     {
      "label": "hosped",
      "url": "https://github.com/jaapa07/hosped",
-     "commitCount": 31,
+     "commitCount": 37,
      "firstCommit": "2026-12-17",
-     "lastCommit": "2026-12-18"
+     "lastCommit": "2026-12-21"
     }
    ],
    "commits": [
+    {
+     "sha": "3d91b64",
+     "d": "2026-12-21",
+     "s": "v10.5: nível mais lento e chefes mais difíceis"
+    },
+    {
+     "sha": "d1151d2",
+     "d": "2026-12-21",
+     "s": "v10.4: abertura mais rápida"
+    },
+    {
+     "sha": "9a1a8da",
+     "d": "2026-12-21",
+     "s": "v10.3: tela de resultado no mesmo estilo"
+    },
+    {
+     "sha": "9156c25",
+     "d": "2026-12-21",
+     "s": "v10.2: telas de dentro no mesmo estilo"
+    },
+    {
+     "sha": "1b72bab",
+     "d": "2026-12-21",
+     "s": "v10.1: menus reorganizados"
+    },
+    {
+     "sha": "fa8cc1b",
+     "d": "2026-12-21",
+     "s": "v10.0: possessão clara"
+    },
     {
      "sha": "8fa1d16",
      "d": "2026-12-18",
@@ -176,9 +206,9 @@
    "tags": [],
    "license": null,
    "languages": {
-    "JavaScript": 590107,
-    "Python": 23178,
-    "HTML": 2382
+    "JavaScript": 623496,
+    "Python": 26279,
+    "HTML": 2448
    },
    "description": null,
    "readmePath": "https://github.com/jaapa07/hosped/blob/HEAD/README.md",
@@ -1078,19 +1108,41 @@
   },
   "elemental-echo": {
    "repoUrl": "https://github.com/jaapa07/Elemental",
-   "pushedAt": "2026-12-16",
+   "pushedAt": "2026-12-21",
    "firstCommit": "2026-12-16",
-   "commitCount": 20,
+   "commitCount": 24,
    "origins": [
     {
      "label": "Claude · elemental-echo",
      "url": "https://github.com/jaapa07/Claude/tree/claude/exciting-darwin-l7buzq/elemental-echo",
-     "commitCount": 12,
+     "commitCount": 14,
      "firstCommit": "2026-12-16",
-     "lastCommit": "2026-12-16"
+     "lastCommit": "2026-12-21"
     }
    ],
    "commits": [
+    {
+     "sha": "543f61e",
+     "d": "2026-12-21",
+     "s": "Elemental Echo v2.1: arte, luz e mapa novos em Alvorada"
+    },
+    {
+     "sha": "317b6be",
+     "d": "2026-12-21",
+     "s": "Elemental Echo v2 em Godot 4: demo jogável de Alvorada"
+    },
+    {
+     "sha": "6c6b297",
+     "d": "2026-12-21",
+     "s": "Elemental Echo v2.1: arte, luz e mapa novos em Alvorada",
+     "o": "Claude · elemental-echo"
+    },
+    {
+     "sha": "208ca6b",
+     "d": "2026-12-21",
+     "s": "Elemental Echo v2 em Godot 4: código da demo de Alvorada",
+     "o": "Claude · elemental-echo"
+    },
     {
      "sha": "7d29567",
      "d": "2026-12-16",
@@ -1207,16 +1259,18 @@
    "tags": [],
    "license": null,
    "languages": {
-    "HTML": 43760184,
-    "JavaScript": 159450,
-    "Python": 12415
+    "HTML": 43765676,
+    "JavaScript": 169716,
+    "GDScript": 102134,
+    "Python": 49860,
+    "GDShader": 6372
    },
    "description": null,
    "readmePath": "https://github.com/jaapa07/Elemental/blob/HEAD/LEIA-ME.md",
    "sections": [
     {
      "title": "Resumo",
-     "md": "Abra **Elemental-Echo.html** em um navegador moderno. O arquivo contém gráficos e código. Não requer internet, conta, instalação nem servidor. Em celulares que mostram o código ou apenas uma prévia de arquivos HTML, use um navegador que execute HTML local ou abra no computador."
+     "md": "> **Novidade:** a v2, feita no Godot 4, está em `v2/`. É uma demo jogável da fase de Alvorada com chefe. Veja [v2/LEIA-ME.md](https://github.com/jaapa07/Elemental/blob/HEAD/v2/LEIA-ME.md) ou jogue em https://jaapa07.github.io/Elemental/v2/.\n\nAbra **Elemental-Echo.html** em um navegador moderno. O arquivo contém gráficos e código. Não requer internet, conta, instalação nem servidor. Em celulares que mostram o código ou apenas uma prévia de arquivos HTML, use um navegador que execute HTML local ou abra no computador."
     },
     {
      "title": "A primeira missão (tutorial jogável)",
@@ -1264,6 +1318,11 @@
      "name": "README",
      "path": "README.md",
      "url": "https://github.com/jaapa07/Elemental/blob/HEAD/README.md"
+    },
+    {
+     "name": "LEIA-ME",
+     "path": "v2/LEIA-ME.md",
+     "url": "https://github.com/jaapa07/Elemental/blob/HEAD/v2/LEIA-ME.md"
     }
    ]
   },
