@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T16:41:33.717Z",
+ "generatedAt": "2026-12-24T16:34:57.046Z",
  "source": "API pública do GitHub",
  "games": {
   "hospedeiro": {
@@ -1465,7 +1465,7 @@
    "repoUrl": "https://github.com/jaapa07/Rpg",
    "pushedAt": "2026-12-23",
    "firstCommit": "2026-12-08",
-   "commitCount": 21,
+   "commitCount": 26,
    "origins": [
     {
      "label": "Claude · jogo-ecos-de-aurora",
@@ -1476,6 +1476,31 @@
     }
    ],
    "commits": [
+    {
+     "sha": "80072ef",
+     "d": "2026-12-23",
+     "s": "Criação de personagem abre no Viajante pronto; o modo livre vira \"Montar do zero\", no fim da lista"
+    },
+    {
+     "sha": "e654a4f",
+     "d": "2026-12-23",
+     "s": "Moradores da vila viram bichos: 14 espécies com as roupas e animações do jogo"
+    },
+    {
+     "sha": "d7ac49c",
+     "d": "2026-12-23",
+     "s": "Guardiã Lanceira e Arqueira Florestal com modelos 3D texturizados"
+    },
+    {
+     "sha": "ee5c302",
+     "d": "2026-12-23",
+     "s": "Cavaleiro da Aurora e Maga Arcana com modelos 3D texturizados"
+    },
+    {
+     "sha": "c981ecc",
+     "d": "2026-12-23",
+     "s": "Viajante com modelo 3D texturizado, no esqueleto e nas animações do jogo"
+    },
     {
      "sha": "8f4f68b",
      "d": "2026-12-23",
@@ -1586,9 +1611,9 @@
    "tags": [],
    "license": null,
    "languages": {
-    "HTML": 14138076,
-    "JavaScript": 645191,
-    "Python": 483677,
+    "HTML": 19631285,
+    "JavaScript": 656105,
+    "Python": 530910,
     "Shell": 1983
    },
    "description": null,
