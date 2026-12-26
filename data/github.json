@@ -1,22 +1,127 @@
 {
- "generatedAt": "2026-12-25T16:38:35.192Z",
+ "generatedAt": "2026-12-26T15:44:13.826Z",
  "source": "API pública do GitHub",
  "games": {
   "warrior": {
    "repoUrl": "https://github.com/jaapa07/Warrior",
-   "pushedAt": "2026-12-25",
+   "pushedAt": "2026-12-26",
    "firstCommit": "2026-12-24",
-   "commitCount": 92,
+   "commitCount": 127,
    "origins": [
     {
      "label": "Warrior",
      "url": "https://github.com/jaapa07/Warrior",
-     "commitCount": 86,
+     "commitCount": 100,
      "firstCommit": "2026-12-24",
-     "lastCommit": "2026-12-25"
+     "lastCommit": "2026-12-26"
     }
    ],
    "commits": [
+    {
+     "sha": "0f35f36",
+     "d": "2026-12-26",
+     "s": "Escadas: o herói acompanha os degraus e o corrimão; escada das Ruínas e patamar do farol abertos"
+    },
+    {
+     "sha": "cc38f61",
+     "d": "2026-12-26",
+     "s": "Mundo 50% maior e combate com ritmo, guarda, golpe certeiro e contra-ataque"
+    },
+    {
+     "sha": "c6116f6",
+     "d": "2026-12-26",
+     "s": "Avisos de progresso pequenos e um por vez; faixa grande só na abertura de capítulo"
+    },
+    {
+     "sha": "6e3deb2",
+     "d": "2026-12-26",
+     "s": "O jogo inteiro também em inglês, com escolha de idioma na abertura e nos ajustes"
+    },
+    {
+     "sha": "a118805",
+     "d": "2026-12-26",
+     "s": "O cinto agora leva 20 poções"
+    },
+    {
+     "sha": "3ad7621",
+     "d": "2026-12-26",
+     "s": "Quatro bichos novos no Vale (gralha, espantalho, trol e ursa), que dá para acalmar sem matar, e avisos menores no celular"
+    },
+    {
+     "sha": "bdaf2ca",
+     "d": "2026-12-26",
+     "s": "Emblemas: 40 medalhas de monstros e 8 de feitos, para trocar por força ou equipamento"
+    },
+    {
+     "sha": "001b29a",
+     "d": "2026-12-25",
+     "s": "Vila não pisca mais por um quadro quando uma obra fica pronta"
+    },
+    {
+     "sha": "e7cf4bc",
+     "d": "2026-12-25",
+     "s": "Acampamento do Vale vira vila: seis obras, moradores, visitas e defesa"
+    },
+    {
+     "sha": "7d6d396",
+     "d": "2026-12-25",
+     "s": "Explica no README como a publicação acontece"
+    },
+    {
+     "sha": "2b29930",
+     "d": "2026-12-25",
+     "s": "Menos equipamento caindo: 5% nos monstros comuns e 70% nos de elite"
+    },
+    {
+     "sha": "014dfe8",
+     "d": "2026-12-25",
+     "s": "Analógico não fica mais preso quando o celular perde a saída do dedo"
+    },
+    {
+     "sha": "3560543",
+     "d": "2026-12-25",
+     "s": "Lamparina: pegadas que só a luz mostra e moradores possuídos para descobrir"
+    },
+    {
+     "sha": "9c00e31",
+     "d": "2026-12-25",
+     "s": "Ilva, Dona Cota, Nina, Filó, Zeca e Seu Bento com poses de andar, lutar, trabalhar e ter medo"
+    },
+    {
+     "sha": "0eb0301",
+     "d": "2026-12-25",
+     "s": "Guardas em pose de ataque e quinze moradores novos: trabalham, correm e conversam"
+    },
+    {
+     "sha": "53a6a44",
+     "d": "2026-12-25",
+     "s": "Abertura diferente: descobrir quem é a sombra na fila e recuperar o nome roubado letra por letra"
+    },
+    {
+     "sha": "47a6af0",
+     "d": "2026-12-25",
+     "s": "História clara do começo ao fim, guardas que lutam, moradores com vida e o menu Quem é quem"
+    },
+    {
+     "sha": "10c709e",
+     "d": "2026-12-25",
+     "s": "Três saves separados na tela inicial"
+    },
+    {
+     "sha": "78c6987",
+     "d": "2026-12-25",
+     "s": "Arte nova na história: rei de barba branca, Salustro lendo, leão de mármore rachado, Violeta e oito objetos"
+    },
+    {
+     "sha": "2e23eee",
+     "d": "2026-12-25",
+     "s": "Efeitos sonoros novos: gravações reais em camadas, passos por tipo de chão, vozes dos monstros e ambientes"
+    },
+    {
+     "sha": "174f310",
+     "d": "2026-12-25",
+     "s": "Animação por esqueleto: heróis, monstros, chefes e moradores se movem de verdade"
+    },
     {
      "sha": "0311c4b",
      "d": "2026-12-25",
@@ -311,118 +416,13 @@
      "sha": "71236c8",
      "d": "2026-12-24",
      "s": "Interiores: Navio Naufragado; o mapa abre dentro dos interiores"
-    },
-    {
-     "sha": "7b8bf00",
-     "d": "2026-12-24",
-     "s": "Interiores: Raízes Fundas e a ponte da gruta ligada"
-    },
-    {
-     "sha": "ca224cb",
-     "d": "2026-12-24",
-     "s": "Interiores: Arquivo Real e Sala do Trono"
-    },
-    {
-     "sha": "b531b09",
-     "d": "2026-12-24",
-     "s": "Interiores: portas, luz própria e a Gruta da Cachoeira"
-    },
-    {
-     "sha": "d592ec5",
-     "d": "2026-12-24",
-     "s": "Missões revisadas: nada trava ao recarregar, pontes abertas e textos corrigidos"
-    },
-    {
-     "sha": "9b104d2",
-     "d": "2026-12-24",
-     "s": "Merge branch 'miss'"
-    },
-    {
-     "sha": "f818946",
-     "d": "2026-12-24",
-     "s": "Telas revisadas no celular e no computador, lugares e mapa mais nítidos"
-    },
-    {
-     "sha": "c92b25b",
-     "d": "2026-12-24",
-     "s": "Tira uma linha que não era usada"
-    },
-    {
-     "sha": "6e682d4",
-     "d": "2026-12-24",
-     "s": "Merge branch 'telas'"
-    },
-    {
-     "sha": "50b3aa2",
-     "d": "2026-12-24",
-     "s": "Nevasca, Brasafunda, Coração do Vazio e mapa nítidos"
-    },
-    {
-     "sha": "af030e9",
-     "d": "2026-12-24",
-     "s": "Janela estreita com mouse: barra do chefe no alto e lista de ganhos acima do botão"
-    },
-    {
-     "sha": "85aafd4",
-     "d": "2026-12-24",
-     "s": "Habilidade trancada legível, recarga com vírgula e mais folga para chefes no alto do mapa"
-    },
-    {
-     "sha": "5f7ad48",
-     "d": "2026-12-24",
-     "s": "Faixas no alto com o celular deitado, dica espera o nome do lugar e tela grande maior"
-    },
-    {
-     "sha": "889e41c",
-     "d": "2026-12-24",
-     "s": "Procurado dos cristais só aparece com a estrada aberta"
-    },
-    {
-     "sha": "55e405c",
-     "d": "2026-12-24",
-     "s": "Pedidos em curso vêm antes das frestas no acompanhamento"
-    },
-    {
-     "sha": "702629d",
-     "d": "2026-12-24",
-     "s": "Estrada da costa e trilha de Lumevivo na largura da pintura"
-    },
-    {
-     "sha": "9679b0d",
-     "d": "2026-12-24",
-     "s": "Conversa com o retrato em cima no celular em pé e luta livre dos botões deitado"
-    },
-    {
-     "sha": "cd52277",
-     "d": "2026-12-24",
-     "s": "Talentos de grupo valem para o grupo inteiro, como o texto promete"
-    },
-    {
-     "sha": "5bac9b1",
-     "d": "2026-12-24",
-     "s": "Textos revistos, pontes e estrada abertas, caçadas e procurados com instrução clara"
-    },
-    {
-     "sha": "e849378",
-     "d": "2026-12-24",
-     "s": "Missões que não travam mais ao recarregar, contagens verdadeiras e prêmio que não se perde"
-    },
-    {
-     "sha": "c6ff6bb",
-     "d": "2026-12-24",
-     "s": "Logo do jogo: abertura, ícone da tela inicial e capa do link"
-    },
-    {
-     "sha": "02005b0",
-     "d": "2026-12-24",
-     "s": "Merge branch 'main' into telas"
     }
    ],
    "tags": [],
    "license": null,
    "languages": {
-    "JavaScript": 159439,
-    "HTML": 2766
+    "JavaScript": 189643,
+    "HTML": 3586
    },
    "description": null,
    "readmePath": "https://github.com/jaapa07/Warrior/blob/HEAD/README.md",
@@ -434,7 +434,7 @@
     {
      "title": "Jogar",
      "kind": "Como jogar",
-     "md": "**https://jaapa07.github.io/Warrior/**\n\nAbre no navegador do celular ou do computador, sem instalar nada. No celular, use \"Adicionar à Tela de Início\" para jogar em tela cheia, com ícone próprio.\n\nPara abrir uma cópia no seu computador:\n\n```\npython3 -m http.server 8080\n```\n\nDepois abra `http://localhost:8080`.\n\n| | Celular | Teclado |\n|---|---|---|\n| Andar | arraste no lado esquerdo | W A S D ou setas |\n| Atacar | botão da espada | F ou mouse |\n| Esquivar | botão da bota | Espaço |\n| Habilidades | três botões redondos | 1, 2, 3 |\n| Supremo | botão grande quando brilhar | R |\n| Poção | frasco | Q |\n| Falar, abrir, colher | botão que aparece perto | E |\n| Trocar de herói | retrato pequeno | Tab, Z, X, C |\n\nO progresso fica salvo no próprio aparelho. Em Ajustes há um código para levar o jogo a outro aparelho."
+     "md": "**https://jaapa07.github.io/Warrior/**\n\nAbre no navegador do celular ou do computador, sem instalar nada. No celular, use \"Adicionar à Tela de Início\" para jogar em tela cheia, com ícone próprio.\n\nPara abrir uma cópia no seu computador:\n\n```\npython3 -m http.server 8080\n```\n\nDepois abra `http://localhost:8080`.\n\n| | Celular | Teclado |\n|---|---|---|\n| Andar | arraste no lado esquerdo | W A S D ou setas |\n| Atacar | botão da espada | F ou mouse |\n| Esquivar | botão da bota | Espaço |\n| Habilidades | três botões redondos | 1, 2, 3 |\n| Supremo | botão grande quando brilhar | R |\n| Poção | frasco | Q |\n| Falar, abrir, colher | botão que aparece perto | E |\n| Trocar de herói | retrato pequeno | Tab, Z, X, C |\n\nO progresso fica salvo no próprio aparelho, em até 3 saves separados. Em Ajustes há um código para levar o jogo a outro aparelho."
     }
    ],
    "docs": [
@@ -526,19 +526,24 @@
   },
   "mare-de-vidro": {
    "repoUrl": "https://github.com/jaapa07/destiny",
-   "pushedAt": "2026-12-24",
+   "pushedAt": "2026-12-26",
    "firstCommit": "2026-12-23",
-   "commitCount": 12,
+   "commitCount": 13,
    "origins": [
     {
      "label": "destiny",
      "url": "https://github.com/jaapa07/destiny",
-     "commitCount": 12,
+     "commitCount": 13,
      "firstCommit": "2026-12-23",
-     "lastCommit": "2026-12-24"
+     "lastCommit": "2026-12-26"
     }
    ],
    "commits": [
+    {
+     "sha": "4d79dd2",
+     "d": "2026-12-26",
+     "s": "Téo com desenhos novos: corrida, caminhada, três golpes, magia, defesa e queda"
+    },
     {
      "sha": "eb5cc07",
      "d": "2026-12-24",
